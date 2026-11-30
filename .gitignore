@@ -2,3 +2,4 @@ farmacia.db
 *.class
 bin/
 out/
+lib/openjfx*/
