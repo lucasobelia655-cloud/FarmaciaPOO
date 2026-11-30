@@ -49,7 +49,7 @@
     -fx-padding: 16px;
 }
 
-.card:hover {
+.product-card:hover {
     -fx-border-color: #F472B6;
     -fx-border-width: 1.5px;
     -fx-cursor: hand;
@@ -128,4 +128,67 @@
 .table-row-cell:selected {
     -fx-background-color: #FCE7F3;
     -fx-text-fill: #831843;
+}
+
+/* Fondo raíz para diálogos (evita esquinas redondeadas raras en ventanas de Windows) */
+.dialog-root {
+    -fx-background-color: #FFFFFF;
+    -fx-padding: 24px;
+}
+
+/* Quitar doble borde interno en ComboBox, DatePicker y Spinner */
+.combo-box, .date-picker, .spinner {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #F9A8D4;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+}
+
+.spinner .text-field, .date-picker .text-field, .combo-box .text-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 6px 10px;
+}
+
+/* RadioButton y CheckBox con paleta rosa */
+.radio-button .radio, .check-box .box {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #F472B6;
+    -fx-border-width: 1.5px;
+}
+
+.radio-button .radio {
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+}
+
+.check-box .box {
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+
+.radio-button:selected .dot, .check-box:selected .mark {
+    -fx-background-color: #DB2777;
+}
+
+/* TextArea estilizado (para el ticket) */
+.text-area {
+    -fx-background-color: #FFFDFD;
+    -fx-border-color: #F9A8D4;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+}
+
+.text-area .content {
+    -fx-background-color: #FFFDFD;
+    -fx-background-radius: 12px;
+}
+
+/* Fondo transparente detrás de tarjetas y estado deshabilitado */
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.btn-cobrar:disabled {
+    -fx-opacity: 0.5;
 }
