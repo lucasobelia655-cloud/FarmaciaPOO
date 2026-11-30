@@ -1,4 +1,4 @@
-package dominio;
+package modelo.impuesto;
 
 public class ImpuestoTasaCero implements CalculadoraImpuesto {
     private static final long serialVersionUID = 1L;

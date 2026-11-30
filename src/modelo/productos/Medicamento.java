@@ -1,4 +1,4 @@
-package dominio;
+package modulo.productos;
 
 import excepciones.DatoInvalidoException;
 import excepciones.ProductoCaducadoException;

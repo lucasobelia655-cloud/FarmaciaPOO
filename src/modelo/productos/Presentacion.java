@@ -1,4 +1,4 @@
-package dominio;
+package modulo.productos;
 
 public class Presentacion {
     PIEZA("Pieza individual");

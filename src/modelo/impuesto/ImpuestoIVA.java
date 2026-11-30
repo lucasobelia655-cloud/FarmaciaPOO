@@ -1,5 +1,6 @@
-package dominio;
-import modelo.ConfiguracionFarmacia;
+package modelo.impuesto;
+
+import config.ConfiguracionFarmacia;
 
 public class ImpuestoIVA implements CalculadoraImpuesto {
     private static final long serialVersionUID = 1L;
