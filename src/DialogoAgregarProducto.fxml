@@ -10,8 +10,7 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-
-<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefWidth="360.0" spacing="14.0" styleClass="card" stylesheets="@salud_integral.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefWidth="360.0" spacing="14.0" styleClass="dialog-root" stylesheets="@salud_integral.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
    <padding>
       <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
    </padding>
@@ -21,7 +20,8 @@
             <Font name="System Bold" size="17.0" />
          </font>
       </Label>
-      <HBox prefHeight="100.0" prefWidth="200.0" spacing="16.0">
+      <Label fx:id="lblInfoStock" text="Stock disponible: 45 piezas • Caja con 20 pzas" textFill="#6b7280" />
+      <HBox spacing="16.0">
          <children>
             <RadioButton fx:id="rbPieza" mnemonicParsing="false" selected="true" text="Por Pieza">
                <toggleGroup>
@@ -31,10 +31,10 @@
             <RadioButton fx:id="rbEmpaque" mnemonicParsing="false" text="Por Empaque / Caja" toggleGroup="$grupoPresentacion" />
          </children>
       </HBox>
-      <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" spacing="12.0">
+      <HBox alignment="CENTER_LEFT" spacing="12.0">
          <children>
             <Label text="Cantidad" />
-            <Spinner fx:id="spCantidad" HBox.hgrow="ALWAYS" />
+            <Spinner fx:id="spCantidad" maxWidth="1.7976931348623157E308" HBox.hgrow="ALWAYS" />
          </children>
       </HBox>
       <Label fx:id="lblSubtotalItem" text="Subtotal: $45.00" textFill="#db2777">
@@ -42,9 +42,9 @@
             <Font size="15.0" />
          </font>
       </Label>
-      <HBox alignment="CENTER_RIGHT" prefHeight="100.0" prefWidth="200.0" spacing="12.0">
+      <HBox alignment="CENTER_RIGHT" spacing="12.0">
          <children>
-            <Button fx:id="btnCancelarAgregar" mnemonicParsing="false" styleClass="btn-cancelar" text="Cancelar" />
+            <Button fx:id="btnCancelarAgregar" cancelButton="true" mnemonicParsing="false" styleClass="btn-cancelar" text="Cancelar" />
             <Button fx:id="btnConfirmarAgregar" mnemonicParsing="false" style="-fx-font-size: 13 px; -fx-padding: 10px 18px;" styleClass="btn-cobrar" text="Agregar al Ticket" />
          </children>
       </HBox>

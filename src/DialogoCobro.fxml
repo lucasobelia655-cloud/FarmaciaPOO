@@ -19,7 +19,7 @@
             <Font size="18.0" />
          </font>
       </Label>
-      <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+      <HBox alignment="CENTER_LEFT">
          <children>
             <Label text="Total a pagar:">
                <font>
@@ -34,7 +34,7 @@
             </Label>
          </children>
       </HBox>
-      <VBox fx:id="panelEfectivo" prefHeight="200.0" prefWidth="100.0" spacing="8.0">
+      <VBox fx:id="panelEfectivo" spacing="8.0">
          <children>
             <TextField fx:id="txtMontoRecibido" promptText="Monto recibido ($)" />
             <HBox prefHeight="100.0" prefWidth="200.0">
@@ -50,12 +50,12 @@
             </HBox>
          </children>
       </VBox>
-      <VBox fx:id="panelTarjeta" prefHeight="200.0" prefWidth="100.0" spacing="8.0">
+      <VBox fx:id="panelTarjeta" spacing="8.0">
          <children>
             <TextField fx:id="txtUltimosDigitos" promptText="Últimos 4 dígitos de la tarjeta" />
             <TextField fx:id="txtAutorizacion" promptText="Número de autorización" />
          </children></VBox>
-      <HBox alignment="CENTER_RIGHT" prefHeight="100.0" prefWidth="200.0" spacing="12.0">
+      <HBox alignment="CENTER_RIGHT" spacing="12.0">
          <children>
             <Button fx:id="btnCancelarCobro" mnemonicParsing="false" styleClass="btn-cancelar" text="Cancelar" />
             <Button fx:id="btnFinalizarVenta" mnemonicParsing="false" style="-fx-font-size: 13px; -fx-padding: 10px 18px;" styleClass="btn-cobrar" text="Finalizar Venta" />

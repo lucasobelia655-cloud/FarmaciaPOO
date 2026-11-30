@@ -8,15 +8,14 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-
-<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefWidth="420.0" spacing="14.0" styleClass="card" stylesheets="@salud_integral.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefWidth="420.0" spacing="14.0" styleClass="dialog-root" stylesheets="@salud_integral.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
    <padding>
       <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
    </padding>
    <children>
       <Label text="Cierre de Turno y Corte de Caja" textFill="#831843">
          <font>
-            <Font size="18.0" />
+            <Font name="System Bold" size="18.0" />
          </font>
       </Label>
       <Label fx:id="lblEfectivoEsperado" text="Efectivo esperado en caja: $1,500.00" textFill="#374151">
@@ -35,10 +34,11 @@
             <Font size="14.0" />
          </font>
       </Label>
-      <HBox alignment="CENTER_RIGHT" prefHeight="100.0" prefWidth="200.0" spacing="12.0">
+      <Label fx:id="lblErrorCobro" textFill="#dc2626" />
+      <HBox alignment="CENTER_RIGHT" spacing="12.0">
          <children>
-            <Button fx:id="btnCancelarCorte" mnemonicParsing="false" styleClass="btn-cancelar" text="Cancelar" />
-            <Button fx:id="btnConfirmarCorte" mnemonicParsing="false" style="-fx-font-size: 13px; -fx-padding: 10px 18px;" styleClass="btn-cobrar" text="Cerrar Turno " />
+            <Button fx:id="btnCancelarCorte" cancelButton="true" mnemonicParsing="false" styleClass="btn-cancelar" text="Cancelar" />
+            <Button fx:id="btnConfirmarCorte" mnemonicParsing="false" style="-fx-font-size: 13px; -fx-padding: 10px 18px;" styleClass="btn-cobrar" text="Cerrar Turno" />
          </children>
       </HBox>
    </children>

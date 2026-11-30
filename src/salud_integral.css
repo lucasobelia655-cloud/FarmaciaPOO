@@ -1,7 +1,7 @@
 /* Fondo general cálido y limpio */
 .root-pane {
     -fx-background-color: #FDF8FA;
-    -fx-font-family: "Segoe UI", "Poppins", sans-serif;
+    -fx-font-family: "Segoe UI", sans-serif;
 }
 
 /* Barra superior con el nombre Farmacia Salud ∫ */
@@ -191,4 +191,16 @@
 
 .btn-cobrar:disabled {
     -fx-opacity: 0.5;
+}
+
+/* Estados especiales de tarjetas de producto */
+.product-card-inactivo {
+    -fx-opacity: 0.6;
+    -fx-background-color: #F9FAFB;
+    -fx-border-color: #E5E7EB;
+}
+
+.product-card-alerta {
+    -fx-border-color: #F59E0B;
+    -fx-border-width: 1.5px;
 }

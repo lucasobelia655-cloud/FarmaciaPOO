@@ -22,7 +22,7 @@
          </font>
       </Label>
       <ComboBox fx:id="cmbCategoria" maxWidth="1.7976931348623157E308" prefWidth="150.0" promptText="Selecciona la categoría..." />
-      <HBox prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+      <HBox spacing="10.0">
          <children>
             <TextField fx:id="txtCodigo" promptText="Código único" HBox.hgrow="ALWAYS" />
             <TextField fx:id="txtPrecio" promptText="Precio ($)" HBox.hgrow="ALWAYS" />
@@ -30,20 +30,20 @@
       </HBox>
       <TextField fx:id="txtNombre" promptText="Nombre del producto" />
       <TextField fx:id="txtStock" promptText="Cantidad en stock" />
-      <VBox fx:id="panelMedicamento" prefHeight="200.0" prefWidth="100.0" spacing="10.0">
+      <VBox fx:id="panelMedicamento" spacing="10.0">
          <children>
             <TextField fx:id="txtLote" promptText="Número de Lote" />
             <DatePicker fx:id="dpCaducidad" maxWidth="1.7976931348623157E308" promptText="Fecha de caducidad" />
             <CheckBox fx:id="chkAntibiotico" mnemonicParsing="false" text="Es antibiótico" />
          </children>
       </VBox>
-      <HBox fx:id="panelMaterial" prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+      <HBox fx:id="panelMaterial" spacing="10.0">
          <children>
             <TextField fx:id="txtUnidadesEmpaque" promptText="Unidades por empaque" HBox.hgrow="ALWAYS" />
             <TextField fx:id="txtPrecioEmpaque" promptText="Precio por empaque ($)" HBox.hgrow="ALWAYS" />
          </children>
       </HBox>
-      <HBox alignment="CENTER_RIGHT" prefHeight="100.0" prefWidth="200.0" spacing="12.0">
+      <HBox alignment="CENTER_RIGHT" spacing="12.0">
          <children>
             <Button fx:id="btnCancelarProducto" mnemonicParsing="false" styleClass="btn-cancelar" text="Cancelar" />
             <Button fx:id="btnGuardarProducto" mnemonicParsing="false" style="-fx-font-size: 13px; -fx-padding: 10px 18px;" styleClass="btn-cobrar" text="Guardar Producto" />
