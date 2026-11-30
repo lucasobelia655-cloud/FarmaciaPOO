@@ -1,4 +1,4 @@
-package dominio;
+package impuesto;
 import java.io.Serializable;
 
 public interface CalculadoraImpuesto extends Serializable {
