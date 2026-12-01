@@ -8,7 +8,7 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<VBox alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="215.0" prefWidth="175.0" spacing="8.0" stylesheets="@salud_integral.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+<VBox alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="240.0" prefWidth="175.0" spacing="8.0" stylesheets="@salud_integral.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
    <padding>
       <Insets bottom="12.0" left="12.0" right="12.0" top="12.0" />
    </padding>
@@ -18,7 +18,7 @@
             <Font name="System Bold" size="10.0" />
          </font>
       </Label>
-      <Label fx:id="lblEstadoProducto" style="-fx-background-color: #FEE2E2; -fx-background-radius: 10px; -fx-padding: 2px 8px;" text="POCO STOCK" textFill="#991b1b">
+      <Label fx:id="lblEstadoProducto" managed="false" styleClass="badge-poco-stock" text="POCO STOCK" visible="false">
          <font>
             <Font name="System Bold" size="10.0" />
          </font>
@@ -40,7 +40,7 @@
       </Label>
       <Label fx:id="lblPrecio" text="\$45.00" textFill="#831843">
          <font>
-            <Font size="16.0" />
+            <Font name="System Bold" size="16.0" />
          </font>
       </Label>
    </children>

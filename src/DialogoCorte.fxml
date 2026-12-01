@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import java.lang.String?>
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
@@ -13,17 +14,22 @@
       <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
    </padding>
    <children>
-      <Label text="Cierre de Turno y Corte de Caja" textFill="#831843">
+      <Label text="Corte de Jornada" textFill="#831843">
          <font>
             <Font name="System Bold" size="18.0" />
          </font>
       </Label>
-      <Label fx:id="lblEfectivoEsperado" text="Efectivo esperado en caja: $1,500.00" textFill="#374151">
+      <Label fx:id="lblInfoCorte" text="Cajero: Administrador • Fecha: Hoy" textFill="#9d174d">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblEfectivoEsperado" text="Efectivo esperado en caja: $0.00" textFill="#374151">
          <font>
             <Font name="System Bold" size="14.0" />
          </font>
       </Label>
-      <Label fx:id="lblTotalTarjetaCorte" text="Total cobrado con tarjeta: $850.00" textFill="#6b7280">
+      <Label fx:id="lblTotalTarjetaCorte" text="Total cobrado con tarjeta: $0.00" textFill="#6b7280">
          <font>
             <Font size="13.0" />
          </font>
@@ -34,11 +40,16 @@
             <Font size="14.0" />
          </font>
       </Label>
-      <Label fx:id="lblErrorCobro" textFill="#dc2626" />
+      <Label fx:id="lblErrorCorte" managed="false" styleClass="error-label" visible="false" wrapText="true" />
       <HBox alignment="CENTER_RIGHT" spacing="12.0">
          <children>
             <Button fx:id="btnCancelarCorte" cancelButton="true" mnemonicParsing="false" styleClass="btn-cancelar" text="Cancelar" />
-            <Button fx:id="btnConfirmarCorte" mnemonicParsing="false" style="-fx-font-size: 13px; -fx-padding: 10px 18px;" styleClass="btn-cobrar" text="Cerrar Turno" />
+            <Button fx:id="btnConfirmarCorte" defaultButton="true" mnemonicParsing="false" text="Confirmar Corte">
+               <styleClass>
+                  <String fx:value="btn-cobrar" />
+                  <String fx:value="btn-dialogo" />
+               </styleClass>
+            </Button>
          </children>
       </HBox>
    </children>

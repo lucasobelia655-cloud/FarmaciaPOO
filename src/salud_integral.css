@@ -55,7 +55,7 @@
     -fx-cursor: hand;
 }
 
-/* Botones de filtro de categorías */
+/* Botones de filtro de categorías (mantiene exactamente tu estilo original) */
 .btn-categoria {
     -fx-background-color: #FCE7F3;
     -fx-text-fill: #9D174D;
@@ -69,7 +69,12 @@
     -fx-cursor: hand;
 }
 
-/* Botón principal de Cobrar */
+.btn-categoria:selected {
+    -fx-background-color: #DB2777;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Botón principal de Cobrar (tu estilo original + variante compacta para diálogos) */
 .btn-cobrar {
     -fx-background-color: linear-gradient(to right, #EC4899, #DB2777);
     -fx-text-fill: #FFFFFF;
@@ -85,7 +90,16 @@
     -fx-cursor: hand;
 }
 
-/* Botón secundario (Cancelar / Limpiar) */
+.btn-cobrar:disabled {
+    -fx-opacity: 0.5;
+}
+
+.btn-dialogo {
+    -fx-font-size: 13px;
+    -fx-padding: 10px 18px;
+}
+
+/* Botón secundario (tu estilo original exacto) */
 .btn-cancelar {
     -fx-background-color: #FFF1F2;
     -fx-text-fill: #E11D48;
@@ -109,7 +123,7 @@
     -fx-border-width: 1.5px;
 }
 
-/* Tabla del ticket limpia */
+/* Tabla limpia */
 .table-view {
     -fx-background-color: transparent;
     -fx-border-color: #FCE7F3;
@@ -130,7 +144,7 @@
     -fx-text-fill: #831843;
 }
 
-/* Fondo raíz para diálogos (evita esquinas redondeadas raras en ventanas de Windows) */
+/* Fondo raíz para diálogos */
 .dialog-root {
     -fx-background-color: #FFFFFF;
     -fx-padding: 24px;
@@ -184,16 +198,16 @@
     -fx-background-radius: 12px;
 }
 
-/* Fondo transparente detrás de tarjetas y estado deshabilitado */
+.ticket-area {
+    -fx-font-family: "Consolas", "Monospaced";
+    -fx-font-size: 12px;
+}
+
 .scroll-pane > .viewport {
     -fx-background-color: transparent;
 }
 
-.btn-cobrar:disabled {
-    -fx-opacity: 0.5;
-}
-
-/* Estados especiales de tarjetas de producto */
+/* Estados especiales y badges de tarjetas de producto */
 .product-card-inactivo {
     -fx-opacity: 0.6;
     -fx-background-color: #F9FAFB;
@@ -203,4 +217,44 @@
 .product-card-alerta {
     -fx-border-color: #F59E0B;
     -fx-border-width: 1.5px;
+}
+
+.badge-poco-stock, .badge-agotado, .badge-caducado {
+    -fx-background-radius: 10px;
+    -fx-padding: 2px 8px;
+    -fx-font-weight: bold;
+}
+
+.badge-poco-stock {
+    -fx-background-color: #FEF3C7;
+    -fx-text-fill: #92400E;
+}
+
+.badge-agotado {
+    -fx-background-color: #E5E7EB;
+    -fx-text-fill: #374151;
+}
+
+.badge-caducado {
+    -fx-background-color: #FEE2E2;
+    -fx-text-fill: #991B1B;
+}
+
+/* Etiquetas de error y tipos de alerta */
+.error-label {
+    -fx-text-fill: #DC2626;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.alerta-error {
+    -fx-text-fill: #DC2626;
+}
+
+.alerta-exito {
+    -fx-text-fill: #059669;
+}
+
+.alerta-aviso {
+    -fx-text-fill: #D97706;
 }
