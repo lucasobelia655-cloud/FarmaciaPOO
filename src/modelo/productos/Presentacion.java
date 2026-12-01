@@ -1,4 +1,4 @@
-package modulo.;
+package modelo.productos;
 
 public class Presentacion {
     PIEZA("Pieza individual");
