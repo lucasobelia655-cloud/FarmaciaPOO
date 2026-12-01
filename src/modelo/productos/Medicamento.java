@@ -1,4 +1,4 @@
-package modulo.productos;
+package modelo.productos;
 
 import excepciones.DatoInvalidoException;
 import excepciones.ProductoCaducadoException;
