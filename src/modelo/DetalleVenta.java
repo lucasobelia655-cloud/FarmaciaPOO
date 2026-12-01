@@ -1,4 +1,4 @@
-package ventas;
+package modelo.ventas;
 
 import modelo.productos.Producto;
 import modelo.productos.Presentacion;
